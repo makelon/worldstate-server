@@ -1759,7 +1759,7 @@
                 "chance": 0.25
             },
             {
-                "name": "Lith L8 Relic (Radiant)",
+                "name": "Lith P10 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.15
             },
@@ -1779,7 +1779,7 @@
                 "chance": 0.125
             },
             {
-                "name": "Lith A13 Relic (Radiant)",
+                "name": "Lith V12 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.125
             },
@@ -1808,7 +1808,7 @@
                 "chance": 0.25
             },
             {
-                "name": "Lith C15 Relic (Radiant)",
+                "name": "Lith G15 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.15
             },
@@ -1857,7 +1857,7 @@
                 "chance": 0.25
             },
             {
-                "name": "Meso D8 Relic (Radiant)",
+                "name": "Meso V18 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.15
             },
@@ -1906,7 +1906,7 @@
                 "chance": 0.2857
             },
             {
-                "name": "Neo A16 Relic (Radiant)",
+                "name": "Neo C12 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.1714
             },
@@ -1921,7 +1921,7 @@
                 "chance": 0.1143
             },
             {
-                "name": "Axi S21 Relic (Radiant)",
+                "name": "Axi A25 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.1429
             },

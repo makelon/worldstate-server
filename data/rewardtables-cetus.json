@@ -2269,7 +2269,7 @@
                 "chance": 0.048499999999999995
             },
             {
-                "name": "Neo A16 Relic",
+                "name": "Neo C12 Relic",
                 "count": 1,
                 "chance": 0.1845
             }
@@ -2301,7 +2301,7 @@
                 "chance": 0.0472
             },
             {
-                "name": "Neo A16 Relic",
+                "name": "Neo C12 Relic",
                 "count": 1,
                 "chance": 0.17920000000000003
             },
@@ -2345,12 +2345,12 @@
                 "chance": 0.25
             },
             {
-                "name": "Lith L8 Relic",
+                "name": "Lith P10 Relic",
                 "count": 1,
                 "chance": 0.011399999999999999
             },
             {
-                "name": "Lith A13 Relic",
+                "name": "Lith V12 Relic",
                 "count": 1,
                 "chance": 0.011399999999999999
             },
@@ -2370,7 +2370,7 @@
                 "chance": 0.011399999999999999
             },
             {
-                "name": "Neo A16 Relic",
+                "name": "Neo C12 Relic",
                 "count": 1,
                 "chance": 0.011399999999999999
             },
@@ -2380,12 +2380,12 @@
                 "chance": 0.011399999999999999
             },
             {
-                "name": "Axi S21 Relic",
+                "name": "Axi A25 Relic",
                 "count": 1,
                 "chance": 0.011399999999999999
             },
             {
-                "name": "Axi D6 Relic",
+                "name": "Axi K13 Relic",
                 "count": 1,
                 "chance": 0.011399999999999999
             },
@@ -2417,12 +2417,12 @@
                 "chance": 0.12869999999999998
             },
             {
-                "name": "Lith L8 Relic",
+                "name": "Lith P10 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
             {
-                "name": "Lith A13 Relic",
+                "name": "Lith V12 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
@@ -2442,7 +2442,7 @@
                 "chance": 0.0058
             },
             {
-                "name": "Neo A16 Relic",
+                "name": "Neo C12 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
@@ -2452,12 +2452,12 @@
                 "chance": 0.0058
             },
             {
-                "name": "Axi S21 Relic",
+                "name": "Axi A25 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
             {
-                "name": "Axi D6 Relic",
+                "name": "Axi K13 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
@@ -2482,22 +2482,22 @@
                 "chance": 0.1404
             },
             {
-                "name": "Lith C15 Relic",
+                "name": "Lith G15 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
             {
-                "name": "Lith G14 Relic",
+                "name": "Lith A14 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
             {
-                "name": "Meso V17 Relic",
+                "name": "Meso S16 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
             {
-                "name": "Meso D8 Relic",
+                "name": "Meso V18 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
@@ -2507,7 +2507,7 @@
                 "chance": 0.0058
             },
             {
-                "name": "Neo C11 Relic",
+                "name": "Neo A17 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
@@ -2517,7 +2517,7 @@
                 "chance": 0.0058
             },
             {
-                "name": "Neo V13 Relic",
+                "name": "Neo R6 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
@@ -2527,12 +2527,12 @@
                 "chance": 0.0058
             },
             {
-                "name": "Axi A21 Relic",
+                "name": "Axi A24 Relic",
                 "count": 1,
                 "chance": 0.0058
             },
             {
-                "name": "Axi A22 Relic",
+                "name": "Axi K14 Relic",
                 "count": 1,
                 "chance": 0.0058
             }
@@ -2554,22 +2554,22 @@
                 "chance": 0.1611
             },
             {
-                "name": "Lith C15 Relic",
+                "name": "Lith G15 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
             {
-                "name": "Lith G14 Relic",
+                "name": "Lith A14 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
             {
-                "name": "Meso V17 Relic",
+                "name": "Meso S16 Relic",
                 "count": 1,
                 "chance": 0.0134
             },
             {
-                "name": "Meso D8 Relic",
+                "name": "Meso V18 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
@@ -2579,7 +2579,7 @@
                 "chance": 0.0067
             },
             {
-                "name": "Neo C11 Relic",
+                "name": "Neo A17 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
@@ -2589,7 +2589,7 @@
                 "chance": 0.0067
             },
             {
-                "name": "Neo V13 Relic",
+                "name": "Neo R6 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
@@ -2599,12 +2599,12 @@
                 "chance": 0.0067
             },
             {
-                "name": "Axi A21 Relic",
+                "name": "Axi A24 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
             {
-                "name": "Axi A22 Relic",
+                "name": "Axi K14 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
@@ -2619,7 +2619,7 @@
                 "chance": 0.0067
             },
             {
-                "name": "Lith V11 Relic",
+                "name": "Lith R6 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
@@ -2629,7 +2629,7 @@
                 "chance": 0.0067
             },
             {
-                "name": "Meso D9 Relic",
+                "name": "Meso D10 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
@@ -2644,17 +2644,17 @@
                 "chance": 0.0067
             },
             {
-                "name": "Neo A16 Relic",
+                "name": "Neo C12 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
             {
-                "name": "Axi S21 Relic",
+                "name": "Axi A25 Relic",
                 "count": 1,
                 "chance": 0.0067
             },
             {
-                "name": "Axi D6 Relic",
+                "name": "Axi K13 Relic",
                 "count": 1,
                 "chance": 0.0067
             },

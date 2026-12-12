@@ -1012,17 +1012,17 @@
                 "chance": 0.025
             },
             {
-                "name": "Lith L8 Relic (Radiant)",
+                "name": "Lith P10 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
             {
-                "name": "Lith A13 Relic (Radiant)",
+                "name": "Lith V12 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
             {
-                "name": "Lith C15 Relic (Radiant)",
+                "name": "Lith G15 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
@@ -1032,7 +1032,7 @@
                 "chance": 0.025
             },
             {
-                "name": "Lith G14 Relic (Radiant)",
+                "name": "Lith A14 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
@@ -1042,7 +1042,7 @@
                 "chance": 0.025
             },
             {
-                "name": "Lith V11 Relic (Radiant)",
+                "name": "Lith R6 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             }
@@ -1081,17 +1081,17 @@
                 "chance": 0.025
             },
             {
-                "name": "Lith L8 Relic (Radiant)",
+                "name": "Lith P10 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
             {
-                "name": "Lith A13 Relic (Radiant)",
+                "name": "Lith V12 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
             {
-                "name": "Lith C15 Relic (Radiant)",
+                "name": "Lith G15 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
@@ -1101,7 +1101,7 @@
                 "chance": 0.025
             },
             {
-                "name": "Lith G14 Relic (Radiant)",
+                "name": "Lith A14 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
@@ -1111,7 +1111,7 @@
                 "chance": 0.025
             },
             {
-                "name": "Lith V11 Relic (Radiant)",
+                "name": "Lith R6 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             }
@@ -1160,12 +1160,12 @@
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso V17 Relic (Radiant)",
+                "name": "Meso S16 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso D8 Relic (Radiant)",
+                "name": "Meso V18 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             },
@@ -1180,12 +1180,12 @@
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso D9 Relic (Radiant)",
+                "name": "Meso D10 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso C11 Relic (Radiant)",
+                "name": "Meso V21 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             }
@@ -1234,12 +1234,12 @@
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso V17 Relic (Radiant)",
+                "name": "Meso S16 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso D8 Relic (Radiant)",
+                "name": "Meso V18 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             },
@@ -1254,12 +1254,12 @@
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso D9 Relic (Radiant)",
+                "name": "Meso D10 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             },
             {
-                "name": "Meso C11 Relic (Radiant)",
+                "name": "Meso V21 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.023799999999999998
             }
@@ -1303,7 +1303,7 @@
                 "chance": 0.025
             },
             {
-                "name": "Neo A16 Relic (Radiant)",
+                "name": "Neo C12 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
@@ -1313,7 +1313,7 @@
                 "chance": 0.025
             },
             {
-                "name": "Neo C11 Relic (Radiant)",
+                "name": "Neo A17 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
@@ -1323,7 +1323,7 @@
                 "chance": 0.025
             },
             {
-                "name": "Neo V13 Relic (Radiant)",
+                "name": "Neo R6 Relic (Radiant)",
                 "count": 1,
                 "chance": 0.025
             },
@@ -1339,67 +1339,72 @@
             {
                 "name": "Corrupted Holokey",
                 "count": 10,
-                "chance": 0.375
+                "chance": 0.36590000000000006
             },
             {
                 "name": "Endo",
                 "count": 1200,
-                "chance": 0.125
+                "chance": 0.122
             },
             {
                 "name": "Sevagoth Chassis Blueprint",
                 "count": 1,
-                "chance": 0.1
+                "chance": 0.09759999999999999
             },
             {
                 "name": "Sevagoth Neuroptics Blueprint",
                 "count": 1,
-                "chance": 0.1
+                "chance": 0.09759999999999999
             },
             {
                 "name": "Sevagoth Systems Blueprint",
                 "count": 1,
-                "chance": 0.1
+                "chance": 0.09759999999999999
             },
             {
                 "name": "Veil Resource Bundle",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
             },
             {
-                "name": "Axi S21 Relic (Radiant)",
+                "name": "Axi A25 Relic (Radiant)",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
             },
             {
-                "name": "Axi D6 Relic (Radiant)",
+                "name": "Axi K13 Relic (Radiant)",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
             },
             {
                 "name": "Axi V14 Relic (Radiant)",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
             },
             {
                 "name": "Axi C12 Relic (Radiant)",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
             },
             {
-                "name": "Axi A21 Relic (Radiant)",
+                "name": "Axi A24 Relic (Radiant)",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
             },
             {
-                "name": "Axi A22 Relic (Radiant)",
+                "name": "Axi C13 Relic (Radiant)",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
             },
             {
-                "name": "Axi P10 Relic (Radiant)",
+                "name": "Axi K14 Relic (Radiant)",
                 "count": 1,
-                "chance": 0.025
+                "chance": 0.024399999999999998
+            },
+            {
+                "name": "Axi C14 Relic (Radiant)",
+                "count": 1,
+                "chance": 0.024399999999999998
             }
         ]
     ]

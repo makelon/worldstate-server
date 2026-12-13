@@ -26,8 +26,8 @@ export const
 		FC_TENNO: 'Tenno',
 		FC_MITW: 'Murmur',
 		FC_NARMER: 'Narmer',
-		FC_TAU_SENTIENT: 'Fornax Drowner',
-		FC_DAZANNAH: 'Dazannah',
+		FC_TAU_SENTIENT: 'Fornax Drowners',
+		FC_DAZANNAH: 'Sump Dazannah',
 	},
 	fomorianTypes: WfMap = {
 		FC_CORPUS: 'Razorback',

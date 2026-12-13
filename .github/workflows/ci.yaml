@@ -12,9 +12,9 @@ jobs:
 
     strategy:
       matrix:
-        node: [ 22, 25 ]
+        node: [ 22, 24 ]
         include:
-          - node: 24
+          - node: 26
             lint: true
 
     name: Build and test (node-${{ matrix.node }})

@@ -36,14 +36,12 @@ export default defineConfig(
 			"no-throw-literal": "error",
 			"preserve-caught-error": "off",
 			"require-await": "error",
-			"style/array-bracket-newline": "error",
 			"style/brace-style": [
 				"error",
 				"stroustrup",
 				{ "allowSingleLine": true },
 			],
 			"style/comma-dangle": ["error", "always-multiline"],
-			"style/function-paren-newline": ["error", "multiline-arguments"],
 			"style/generator-star-spacing": ["error", "after"],
 			"style/indent": [
 				"error",
@@ -51,6 +49,7 @@ export default defineConfig(
 				{ SwitchCase: 1 },
 			],
 			"style/linebreak-style": "error",
+			"style/list-style": "error",
 			"style/no-mixed-operators": [
 				"error",
 				{ groups: [["&&", "||"]] },
@@ -60,7 +59,6 @@ export default defineConfig(
 				{ max: 1 },
 			],
 			"style/nonblock-statement-body-position": "error",
-			"style/object-curly-newline": "error",
 			"style/semi": ["error", "never"],
 		},
 	},

@@ -103,7 +103,7 @@ export default class Server {
 				const address = config.listen.substring(0, addrLen),
 					port = Number(config.listen.substring(addrLen + 1))
 				let address6: string | undefined
-				if (address[0] === '[' && address[address.length - 1] === ']' ) {
+				if (address[0] === '[' && address[address.length - 1] === ']') {
 					address6 = address.slice(1, -1)
 				}
 				if (address6 && isIPv6(address6)) {

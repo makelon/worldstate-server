@@ -4,7 +4,7 @@ export let
 	locations: WfMap,
 	nodeMissionTypes: WfMap,
 	nodeFactions: WfMap,
-	challenges: {[id: string]: WfChallengeInfo},
+	challenges: { [id: string]: WfChallengeInfo },
 	translations: WfMap
 
 export const

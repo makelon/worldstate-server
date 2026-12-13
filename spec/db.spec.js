@@ -38,7 +38,7 @@ describe('Database', () => {
 		db.setupTables(() => {
 			const dbTable = db.getTable('patch')
 			expect(dbTable.getAll().length).toBe(1)
-			expect(dbTable.get('test1')).toEqual({ id: 'test1', data: 'Test 1', patch: 'Patch 1'})
+			expect(dbTable.get('test1')).toEqual({ id: 'test1', data: 'Test 1', patch: 'Patch 1' })
 			done()
 		})
 	})

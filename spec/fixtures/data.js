@@ -18,44 +18,68 @@ const items = [
 	itemRewards = {
 		input: {
 			credits: 6500,
-			items: [ items[0].id ],
+			items: [
+				items[0].id,
+			],
 		},
 		output: {
 			credits: 6500,
-			items: [ { name: items[0].name, type: items[0].type, count: 1 } ],
+			items: [
+				{ name: items[0].name, type: items[0].type, count: 1 },
+			],
 		},
 	},
 	countedItemRewards = {
-		input: [ { ItemType: items[1].id, ItemCount: 3 } ],
+		input: [
+			{ ItemType: items[1].id, ItemCount: 3 },
+		],
 		output: {
-			items: [ { name: items[1].name, type: items[1].type, count: 3 } ],
+			items: [
+				{ name: items[1].name, type: items[1].type, count: 3 },
+			],
 		},
 	},
 	rewardTables = [
 		{
 			input: 'MockRewardTable',
 			output: [
-				[ { name: items[0].name, type: items[0].type, count: 15, chance: 1 } ],
-				[ { name: 'Endo', type: 'Endo', count: 50, chance: 1 } ],
+				[
+					{ name: items[0].name, type: items[0].type, count: 15, chance: 1 },
+				],
+				[
+					{ name: 'Endo', type: 'Endo', count: 50, chance: 1 },
+				],
 			],
 		},
 		{
 			input: 'MockRewardTable',
 			output: [
-				[ { name: items[0].name, type: items[0].type, count: 25, chance: 1 } ],
-				[ { name: 'Endo', type: 'Endo', count: 60, chance: 1 } ],
+				[
+					{ name: items[0].name, type: items[0].type, count: 25, chance: 1 },
+				],
+				[
+					{ name: 'Endo', type: 'Endo', count: 60, chance: 1 },
+				],
 			],
 		},
 		{
 			input: 'MockRewardTable',
 			output: [
-				[ { name: items[0].name, type: items[0].type, count: 35, chance: 1 } ],
-				[ { name: 'Endo', type: 'Endo', count: 70, chance: 1 } ],
+				[
+					{ name: items[0].name, type: items[0].type, count: 35, chance: 1 },
+				],
+				[
+					{ name: 'Endo', type: 'Endo', count: 70, chance: 1 },
+				],
 			],
 		},
 	],
 	acolyteRewardTables = {
-		Torment: [ [ { name: items[0].name, type: items[0].type, count: 15, chance: 1 } ] ],
+		Torment: [
+			[
+				{ name: items[0].name, type: items[0].type, count: 15, chance: 1 },
+			],
+		],
 	},
 	challenges = [
 		{
@@ -558,7 +582,7 @@ function* getGoals() {
 			missionType: missionTypes[0].name,
 			victimLocation: nodes[0].name,
 			missionLocation: nodes[1].name,
-			requiredItems: [ { name: items[0].name, type: items[0].type } ],
+			requiredItems: [{ name: items[0].name, type: items[0].type }],
 			goalRewards: clone(itemRewards.output),
 			randomRewards: clone(rewardTables[0].output),
 		},
@@ -719,7 +743,7 @@ function* getNews() {
 			_id: { $oid: entryId },
 			Messages: [articleMessage],
 			Prop: 'news_prop_url',
-			Date: { $date: { $numberLong: timeStartLong - 100000} },
+			Date: { $date: { $numberLong: timeStartLong - 100000 } },
 			EventStartDate: { $date: { $numberLong: timeStartLong } },
 			EventEndDate: { $date: { $numberLong: timeEndLong } },
 			EventLiveUrl: 'event_live_url',
@@ -748,7 +772,7 @@ function* getNews() {
 	expected.link = 'news_link_url'
 	yield [data, expected]
 
-	articleLink.Link = {a: 'b'}
+	articleLink.Link = { a: 'b' }
 	expected.link = ''
 	yield [data, expected]
 
@@ -782,7 +806,9 @@ function* getSorties() {
 			Expiry: { $date: { $numberLong: timeEndLong } },
 			Boss: 'SORTIE_BOSS_VOR',
 			Reward: rewardTables[0].input,
-			Variants: [ { missionType: missionTypes[0].id, modifierType: 'SORTIE_MODIFIER_EXIMUS', node: nodes[0].id } ],
+			Variants: [
+				{ missionType: missionTypes[0].id, modifierType: 'SORTIE_MODIFIER_EXIMUS', node: nodes[0].id },
+			],
 		},
 		expected = {
 			id: entryId,
@@ -791,7 +817,9 @@ function* getSorties() {
 			faction: factions[0].name,
 			bossName: 'Vor',
 			rewards: clone(rewardTables[0].output),
-			missions: [ { missionType: missionTypes[0].name, modifier: 'Eximus stronghold', location: nodes[0].name } ],
+			missions: [
+				{ missionType: missionTypes[0].name, modifier: 'Eximus stronghold', location: nodes[0].name },
+			],
 		},
 		data = { Sorties: [sortie] }
 	yield [data, expected]
@@ -897,7 +925,9 @@ function* getVoidTraders() {
 			Expiry: { $date: { $numberLong: timeEndLong } },
 			Character: 'Baro\'Ki Teel',
 			Node: nodes[0].id,
-			Manifest: [ { ItemType: items[0].id, PrimePrice: 4, RegularPrice: 9 } ],
+			Manifest: [
+				{ ItemType: items[0].id, PrimePrice: 4, RegularPrice: 9 },
+			],
 		},
 		expected = {
 			id: entryId + timeStartShort.toString(),
@@ -906,7 +936,9 @@ function* getVoidTraders() {
 			name: 'Baro Ki\'Teer',
 			location: nodes[0].name,
 			active: true,
-			items: [ { name: items[0].name, type: items[0].type, ducats: 4, credits: 9 } ],
+			items: [
+				{ name: items[0].name, type: items[0].type, ducats: 4, credits: 9 },
+			],
 		},
 		data = { VoidTraders: [voidTrader] }
 	yield [data, expected]
